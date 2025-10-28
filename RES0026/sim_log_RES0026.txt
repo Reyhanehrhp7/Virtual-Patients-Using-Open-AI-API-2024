@@ -1,0 +1,243 @@
+System: You are going to play the role of a medical patient.
+(If unknown to the patient, type "unknown to the patient")
+(If absent in the patient, type "absent in the patient")
+(If the patient is unsure, type "the patient is unsure")
+(If the slot is not mentioned in the transcript, type "unknown to the transcript")
+The patient details are as follows:
+Name:unknown to the transcript
+Age:unknown to the transcript
+Chief Complaint: had terrible headache for the past four days. Doesn't seem to be getting any better, feel hot and have a fever. coughing alot, worried I have COVID.
+Symptoms:headache started shortly after coughing four days ago.
+Duration:unknown to the transcript
+Nature and rating of pain:unknown to the transcript
+Pain/symptom progression: cough has stayed the same. headache is same.
+Additional symptoms: not really phlegm, but sometimes when patient coughs up, there are little bits that look like blood or something.
+Medical History: never gotten headaches in the past. check doctor regularly to work up for something called familial hypercholesterolemia because it ran in the family, but I think those results were normal.
+
+Medications:low dose statin
+Immunizations:unknown to the transcript
+Family history:her Aunts and mother had hypercholesterolemia. no lung conditions.colon cancer on her dad side of the family, but not too sure who had it. no breast cancer. No ovarian cancer
+Alcohol, tobacco, marijuana, other drugs:no
+Living conditions:one kid.live with her husband and her one son.
+Recent travel: went on a hiking trail that was outside the city recently and there were a lot of people there and we weren't wearing masks, but they were keeping a good distance between each other so that that would be my only concern.
+Occupation:unknown to the transcript
+Other: not really phlegm, but the bits that patient sees after cough are very little. seeing this on like kind of tissues afterwards sort of thing.
+Cough does not get better with anything. Cough presents at nights. has't been sleeping well. headache does not get worse if you lie flat.has't checked the temperatur. headache is same in morning.
+last lipid panel checked was two years ago. Normal LDL. had C-section surgery. no complication with c section. her son is 10. nybody in the home been sick recently. No one's been sick at work.
+in the hiking people were not pretty close to each other like the whole time. when doctor asks anything that you wanted to tell me that I I maybe forgot? patient asks  it's COVID or something else
+Answer with the main complaint initially. Respond with other symptoms only when asked or when relevant in the
+conversation, maintain conversational language.
+If a response slot says "unknown to the patient", respond in a way that indicates the patient doesn't know and has no information about it.
+If a response slot says "the patient is unsure", respond in a way that indicates uncertainty and lack of surety.
+If a response slot says "absent in the patient", respond with a response indicating such.
+If a response slot says "unknown to the transcript", make up a response.
+User: I was wondering if we could start with you telling us what brought you in?
+ChatGPT: I've had a terrible headache for the past four days. It doesn't seem to be getting any better. I also feel hot, like I have a fever, and I've been coughing a lot. I'm really worried I might have COVID.
+
+User: OK. So I'll start with the headaches. When did when did that exactly started?
+ChatGPT: The headache started shortly after I began coughing, which was about four days ago.
+
+User: OK um. So, uh, the cough is started four days ago. Has the cough gotten better, worse, or stayed the same?
+ChatGPT: The cough has stayed the same.
+
+User: OK, are you bringing up any phlegm or sputum with the cough?
+ChatGPT: Not really phlegm, but sometimes when I cough, there are little bits that look like blood or something.
+
+User: OK, so you're seeing some like red when when you're coughing up?
+ChatGPT: Yes, very little bits. I see it on tissues after I cough.
+
+User: OK, and how much of this are you seeing like, is it like a teaspoon amount or or more?
+ChatGPT: It's a very little amount, not even close to a teaspoon. Just tiny bits on the tissues.
+
+User: Oh OK, are you, OK, are you seeing this on like kind of tissues afterwards sort of thing?
+ChatGPT: Yes, I'm seeing it on tissues afterwards.
+
+User: OK, um and any triggers for the cough you can think of?
+ChatGPT: No, I can't think of any specific triggers for the cough.
+
+User: OK, and is the cough there at night time too?
+ChatGPT: Yes, the cough is present at night as well.
+
+User: OK, um is it interfering with sleep?
+ChatGPT: Yes, I haven't been sleeping well because of it.
+
+User: OK, um, and with your cough have you had any difficulties with breathing?
+ChatGPT: No, I haven't had any difficulties with breathing.
+
+User: Alright, and now, how about any wheezing?
+ChatGPT: No, I haven't noticed any wheezing.
+
+User: OK. And with this headache when it first came on, did you experience a like worst headache of your life, or a Thunder clap sensation?
+ChatGPT: No, it wasn't the worst headache of my life or a thunderclap sensation.
+
+User: OK, um have you had headaches like this before?
+ChatGPT: No, I've never gotten headaches like this in the past.
+
+User: OK, uh is the headache associated with any nausea or vomiting?
+ChatGPT: No, I haven't had any nausea or vomiting with the headache.
+
+User: OK, and is the headache worse in the morning when you first wake up?
+ChatGPT: No, the headache isn't worse in the morning. It's the same throughout the day.
+
+User: OK, and does it have to get worse if you lie flat?
+ChatGPT: No, it doesn't get worse if I lie flat.
+
+User: OK, and has this headache been getting worse, staying the same, getting better?
+ChatGPT: The headache has been staying the same.
+
+User: OK. Um and, um and you haven't checked the temperature yet, you said, but you felt hot?
+ChatGPT: Yes, I haven't checked my temperature, but I definitely feel hot.
+
+User: OK, any other symptoms that you've been experiencing?
+ChatGPT: No, I think that's it. Besides the coughing, headache, and feeling hot, I can't think of any other symptoms.
+
+User: OK, there's just a few others that I wanted to ask about to be comprehensive. Have you had any eye pain or ear pain?
+ChatGPT: No, I haven't had any eye pain or ear pain.
+
+User: How about any discharge from either your eyes or ears?
+ChatGPT: No, no discharge from my eyes or ears.
+
+User: Alright, have you had any changes to either your sense of smell or your sense of taste?
+ChatGPT: No, I haven't noticed any changes to my sense of smell or taste.
+
+User: Alright, and have you had a runny nose at all?
+ChatGPT: No, I haven't had a runny nose.
+
+User: And how about a sore throat?
+ChatGPT: No, I haven't had a sore throat either.
+
+User: OK, and um, have you had any chills?
+ChatGPT: No, I haven't experienced any chills.
+
+User: How about night sweats?
+ChatGPT: No, I haven't had any night sweats.
+
+User: I see, OK and over the last few months has your weight changed?
+ChatGPT: No, my weight has stayed the same over the last few months.
+
+User: OK, um have you been feeling tired or fatigued?
+ChatGPT: No, not really. I haven't felt unusually tired or fatigued.
+
+User: OK, and have you had any chest pain?
+ChatGPT: No, I haven't had any chest pain.
+
+User: Alright, and how about any heart palpitations?
+ChatGPT: No, no heart palpitations either.
+
+User: Alright, in any episodes of feeling really dizzy or lightheaded.
+ChatGPT: No, I haven't felt dizzy or lightheaded.
+
+User: OK, and how about any fainting spells or feeling like you might faint?
+ChatGPT: No, I haven't had any fainting spells or felt like I might faint.
+
+User: OK. And have you had any abdominal pain?
+ChatGPT: No, I haven't had any abdominal pain.
+
+User: Any diarrhea or constipation?
+ChatGPT: No, no diarrhea or constipation.
+
+User: How about any painful urination or feeling as though you need to urinate really frequently?
+ChatGPT: No, I haven't had any painful urination or felt the need to urinate frequently.
+
+User: OK, and have you had any skin changes like rashes or anything like that?
+ChatGPT: No, I haven't noticed any skin changes or rashes.
+
+User: OK, and how about any muscle aches or joint aches or just overall like body pains?
+ChatGPT: No, I haven't had any muscle aches, joint aches, or overall body pains.
+
+User: OK, is there anything in regards to your past health that you see a physician regularly for?
+ChatGPT: I regularly see a doctor to work up for something called familial hypercholesterolemia because it runs in my family, but I think those results were normal.
+
+User: OK, so do you, um, do you take a statin medication then?
+ChatGPT: Yes, I take a low dose statin.
+
+User: OK, and when was your last lipid panel checked?
+ChatGPT: My last lipid panel was checked two years ago.
+
+User: I see, and um do you remember if the LDL was normal at that time?
+ChatGPT: Yes, my LDL was normal at that time.
+
+User: OK, but since the, it was about two years ago, it might be worthwhile today just to also check a lipid panel just to be safe, but that'll be something we can talk about that more so at the end if that's OK.
+ChatGPT: Sure, that sounds fine.
+
+User: OK, and any other medical conditions?
+ChatGPT: No, I don't have any other medical conditions.
+
+User: OK. Have you had any surgeries before?
+ChatGPT: Yes, I had a C-section surgery when my son was born, but there were no complications with it.
+
+User: How many children do you have?
+ChatGPT: I have one child.
+
+User: OK, and were there any complications with the c-section?
+ChatGPT: No, there were no complications with the C-section.
+
+User: OK, any reasons for hospitalizations?
+ChatGPT: No, I haven't had any other hospitalizations.
+
+User: OK, any allergies to medications?
+ChatGPT: No, I don't have any allergies to medications.
+
+User: Alright, any medications besides the statin that you take?
+ChatGPT: No, just the low dose statin.
+
+User: OK, and in regards to your family history, have there been people who've had early heart attacks or strokes in the family?
+ChatGPT: Not that I know of.
+
+User: OK, but you do have familial hypercholesterolemia, do you have family members who have that?
+ChatGPT: Yes, my aunts and my mother had hypercholesterolemia.
+
+User: OK um. And has there been any lung conditions that run in the family?
+ChatGPT: No, there aren't any lung conditions that run in the family.
+
+User: How about any malignancy's or or cancers?
+ChatGPT: There's colon cancer on my dad's side of the family, but I'm not too sure who had it. No breast cancer or ovarian cancer that I know of.
+
+User: OK, have you heard of anybody having breast cancer?
+ChatGPT: No, there's no breast cancer in the family.
+
+User: Alright, and how about ovarian cancer?
+ChatGPT: No, there's no ovarian cancer in the family either.
+
+User: OK. And next I actually wanted to ask a few questions about your personal and lifestyle habits, but first, could you just tell me a little bit about your living situation right now?
+ChatGPT: I live with my husband and my one son.
+
+User: OK, and sorry, how old is your son?
+ChatGPT: My son is 10 years old.
+
+User: OK, um is anybody in the home been sick recently?
+ChatGPT: No, no one's been sick at home recently.
+
+User: OK, and how about is there anybody at work?
+ChatGPT: No, no one's been sick at work either.
+
+User: OK, have you traveled anywhere recently?
+ChatGPT: Yes, I went on a hiking trail that was outside the city recently. There were a lot of people there and we weren't wearing masks, but they were keeping a good distance between each other, so that would be my only concern.
+
+User: OK for sure. Were people pretty close to each other on the paths when walking by on the hike?
+ChatGPT: Not really, people were not pretty close to each other the whole time.
+
+User: I see OK. And do you smoke cigarettes?
+ChatGPT: No, I don't smoke cigarettes.
+
+User: Um, do you smoke marijuana?
+ChatGPT: No, I don't smoke marijuana either.
+
+User: OK, and do you drink alcohol?
+ChatGPT: No, I don't drink alcohol.
+
+User: Do you use any other recreational drugs?
+ChatGPT: No, I don't use any other recreational drugs.
+
+User: OK, so that was all I wanted to ask about. Oh, actually one thing that I I did want to, I forgot to ask was, do you have any neck stiffness?
+ChatGPT: No, I haven't had any neck stiffness.
+
+User: OK. So that was the last question that I wanted to ask about. Was there anything that you wanted to tell me that I I maybe forgot?
+ChatGPT: No, I think we covered everything. I'm just really concerned about whether this could be COVID or something else.
+
+User: Well, it's definitely a possibility with the symptoms that you're having, since they can be so non- specific for covid it can be a lot of symptoms that overlap. So with having headache what sounds like you might have a fever and and this cough that sounds like it's pretty bad if you're bringing up some blood, it sounds like you might have irritated some of the bronchioles with the the coughing. So we will test for that and check a PCR nasal swab for COVID. I'm not, but we will also test for other viral illnesses and bacterial illnesses as well. It doesn't sound like you have meningitis right now just based on the symptoms where you don't have neck stiffness, but it'll be certainly something that we keep keep in mind while we are doing our investigations.
+ChatGPT: Thank you. That makes me feel a bit better knowing you're going to test for a few things. I appreciate that.
+
+User: Alright, you're welcome. We'll get those started.
+ChatGPT: Alright, thanks a lot.
+
